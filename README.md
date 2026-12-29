@@ -5,6 +5,7 @@
 ## Skills
 
 - [code-quality-review](skills/code-quality-review/SKILL.md) — 代码质量审查与重构规范：代码自解释、非必要不写注释、跨文件统一命名、维持功能前提下删减代码与 API。
+- [ui-delivery-report](skills/ui-delivery-report/SKILL.md) — UI 交付报告与验收工作流：静态视口截图 + 组件级 Animated WebP 录制与关键帧核查，边验收边修复并输出极简临时报告。
 - [ui-design-spec](skills/ui-design-spec/SKILL.md) — UI 设计、实现与审查规范，默认优先使用 HeroUI v3 原版组件。
 
 ## 使用
